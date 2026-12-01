@@ -58,6 +58,10 @@
 <u>To add/stage **and** commit all _tracked_ files (modified or deleted) in one step</u>:<br>
 `$git commit -am “<Some message to display with commit>”`
 
+<u>To rewind your local commit *history* (not the code itself) back to the last push (matching the remote's last commit) without affecting *any* of your current files</u>:\
+`$git reset --soft origin/main`\
+This allows you to combine all the intermediate **local** commits from the last push to current into one clean commit
+
 <u>To create annotated tags (package versions) and associate them with your commits</u>:<br>
 `$git tag -a v0.1.0 -m "<some_message>"` -> `$git push --follow-tags`\
 (running `git push --tags` will **only** push the tags, without the commits)
