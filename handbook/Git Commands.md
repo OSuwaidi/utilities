@@ -1,5 +1,7 @@
 # Git Commands
 
+<br>
+
 ## Repository Setup and Configuration
 
 ### Initialize a repository
@@ -30,6 +32,8 @@ Clone only one branch with a shallow history:
 ```sh
 git clone -b <branch_name> --single-branch --depth 1 <repo_url>
 ```
+
+<br>
 
 ## Working with the Staging Area
 
@@ -95,6 +99,8 @@ Remove all staged files from the staging area:
 git reset
 ```
 
+<br>
+
 ## Tracking and Ignoring Files
 
 ### List tracked files
@@ -124,6 +130,8 @@ Resume tracking local changes to the file:
 ```sh
 git update-index --no-skip-worktree <file.ext>
 ```
+
+<br>
 
 ## Commits and Commit History
 
@@ -159,6 +167,8 @@ Run garbage collection to remove unnecessary files and optimize local repository
 git gc
 ```
 
+<br>
+
 ## Tags and Releases
 
 ### Create and push an annotated tag
@@ -180,6 +190,8 @@ Push tags only, without pushing commits:
 ```sh
 git push --tags
 ```
+
+<br>
 
 ## Remotes
 
@@ -212,6 +224,8 @@ A local repository can be connected to multiple remotes.
 ```sh
 git remote rm <origin>
 ```
+
+<br>
 
 ## Branches
 
@@ -322,6 +336,8 @@ Fetch remote branches and prune deleted remote-tracking branches locally:
 git fetch <origin> --prune
 ```
 
+<br>
+
 ## Fetching, Pulling, and Pushing
 
 ### Fetch remote changes
@@ -383,6 +399,8 @@ git pull --rebase
 
 Rebase moves local commits to the top of the remote branch and keeps the commit history linear.
 
+<br>
+
 ## Resolving Diverged Histories and Merge Conflicts
 
 When local and remote branches have diverged, both histories contain commits that the other does not. Reconcile the histories with `rebase` or `merge`.
@@ -412,6 +430,8 @@ git switch main
 git merge <new-branch>
 git branch -d <new-branch>
 ```
+
+<br>
 
 ## Git Submodules
 
@@ -454,6 +474,8 @@ After making commits and pushing changes within the submodule, update the submod
 cd ..
 git commit -am "update submodule"
 ```
+
+<br>
 
 ## Git LFS
 
